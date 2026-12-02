@@ -1,0 +1,31 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+  A00000000000000000000001 = {isa = PBXBuildFile; fileRef = A00000000000000000000011; };
+  A00000000000000000000002 = {isa = PBXBuildFile; fileRef = A00000000000000000000012; };
+  A00000000000000000000003 = {isa = PBXBuildFile; fileRef = A00000000000000000000013; };
+  A00000000000000000000011 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = D14iOSApp.swift; sourceTree = "<group>"; };
+  A00000000000000000000012 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+  A00000000000000000000013 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BLEManager.swift; sourceTree = "<group>"; };
+  A00000000000000000000014 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+  A00000000000000000000020 = {isa = PBXGroup; children = (A00000000000000000000011,A00000000000000000000012,A00000000000000000000013,A00000000000000000000014,); path = D14iOS; sourceTree = "<group>"; };
+  A00000000000000000000021 = {isa = PBXGroup; children = (A00000000000000000000020,); sourceTree = "<group>"; };
+  A00000000000000000000030 = {isa = PBXFileReference; lastKnownFileType = wrapper.application; path = D14iOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+  A00000000000000000000031 = {isa = PBXGroup; children = (A00000000000000000000030,); name = Products; sourceTree = "<group>"; };
+  A00000000000000000000040 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000001,A00000000000000000000002,A00000000000000000000003,); runOnlyForDeploymentPostprocessing = 0; };
+  A00000000000000000000041 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+  A00000000000000000000042 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+  A00000000000000000000050 = {isa = PBXNativeTarget; buildConfigurationList = A00000000000000000000060; buildPhases = (A00000000000000000000040,A00000000000000000000041,A00000000000000000000042,); buildRules = (); dependencies = (); name = D14iOS; productName = D14iOS; productReference = A00000000000000000000030; productType = "com.apple.product-type.application"; };
+  A00000000000000000000051 = {isa = PBXProject; attributes = {BuildIndependentTargetsIn parallel = 1; LastUpgradeCheck = 1600;}; buildConfigurationList = A00000000000000000000061; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en,Base,); mainGroup = A00000000000000000000021; productRefGroup = A00000000000000000000031; projectDirPath = ""; projectRoot = ""; targets = (A00000000000000000000050,); };
+  A00000000000000000000060 = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000070,A00000000000000000000071,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+  A00000000000000000000061 = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000072,A00000000000000000000073,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+  A00000000000000000000070 = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = ru.d14.app.ios; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; INFOPLIST_FILE = D14iOS/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; GENERATE_INFOPLIST_FILE = NO; CODE_SIGNING_ALLOWED = NO;}; name = Debug; };
+  A00000000000000000000071 = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = ru.d14.app.ios; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; INFOPLIST_FILE = D14iOS/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; GENERATE_INFOPLIST_FILE = NO; CODE_SIGNING_ALLOWED = NO;}; name = Release; };
+  A00000000000000000000072 = {isa = XCBuildConfiguration; buildSettings = {BuildIndependentTargetsInParallel = 1;}; name = Debug; };
+  A00000000000000000000073 = {isa = XCBuildConfiguration; buildSettings = {BuildIndependentTargetsInParallel = 1;}; name = Release; };
+ };
+ rootObject = A00000000000000000000051;
+}
